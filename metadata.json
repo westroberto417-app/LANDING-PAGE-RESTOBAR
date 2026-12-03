@@ -1,0 +1,6 @@
+{
+  "name": "Santino's Restobar — West Soluciones Informáticas",
+  "description": "Plataforma digital para negocios gastronómicos comercializada por WEST SOLUCIONES INFORMÁTICAS. Prueba gratuita 48 horas y planes en pesos argentinos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
